@@ -94,6 +94,7 @@ GitHub Copilot 提供三種主要方式來客製化 AI 回應，並針對您的�
 - [GitHub Copilot Chat 文件](https://code.visualstudio.com/docs/copilot/chat/copilot-chat) - 完整聊天功能指南
 - [自訂聊天模式](https://code.visualstudio.com/docs/copilot/chat/chat-modes) - 進階聊天配置
 - [VS Code 設定](https://code.visualstudio.com/docs/getstarted/settings) - 一般 VS Code 配置指南
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 🛠️ 開發配置
 
